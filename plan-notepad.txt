@@ -1,0 +1,33 @@
+buddy/
+├── main.py                    # Main entry point for the app
+├── assistant/                 # Voice recognition and response logic
+│   ├── __init__.py            # Initialize assistant features
+│   ├── voice_assistant.py     # Logic for listening and speaking
+│   ├── language_support.py    # Multi-language replies
+├── camera/                    # Camera and gesture control
+│   ├── __init__.py
+│   ├── gesture_control.py     # Gesture recognition logic
+│   ├── eye_control.py         # Eye movement control
+├── emotion/                   # Emotion detection logic (voice, facial)
+│   ├── __init__.py
+│   ├── voice_emotion.py       # Detects emotions from voice
+│   ├── face_emotion.py        # Detects emotions from face
+├── weather/                   # Weather info using location
+│   ├── __init__.py
+│   ├── get_weather.py         # Gets live weather info
+├── datetime_module/           # Date and time-based logic
+│   ├── __init__.py
+│   ├── get_datetime.py        # Gets date, time, and greeting
+├── payments/                  # Recharge, payments mock integration
+│   ├── __init__.py
+│   ├── mobile_recharge.py     # Handles mobile recharge commands
+│   ├── payment_gateway.py     # Mock payment interface
+├── friends_module/            # Contacts, calls, texts
+│   ├── __init__.py
+│   ├── call_message.py        # Logic for calling or messaging friends
+├── config/                    # Configuration files
+│   ├── settings.py            # General app settings, language
+│   ├── language_dict.py       # Translation dictionary
+└── utils/                     # Helper functions
+    ├── __init__.py
+    ├── helper.py              # Helper functions (e.g., converting speech to text)
